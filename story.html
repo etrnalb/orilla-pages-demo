@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Our Story · Orilla del Cielo</title>
+  <meta name="description" content="Orilla del Cielo: Latino-owned coffee shop in Pasadena and Galena Park, TX. Café de olla, horchata, signature matcha and house-made syrups. Pasadena is open 5 AM – 1 AM with a drive-thru. Order ahead online." />
+  <!-- Search + sharing. URLs assume the site is deployed at https://www.orilladelcielo.com/; update them if it lives elsewhere. -->
+  <link rel="canonical" href="https://www.orilladelcielo.com/story.html" />
+  <meta name="theme-color" content="#3a1002" />
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Orilla del Cielo" />
+  <meta property="og:title" content="Orilla Del Cielo | Cafe A Su Gusto" />
+  <meta property="og:description" content="Latino-owned coffee shop in Pasadena &amp; Galena Park, TX. Café de olla, horchata, signature matcha. Open 5 AM – 1 AM with a drive-thru." />
+  <meta property="og:url" content="https://www.orilladelcielo.com/story.html" />
+  <meta property="og:image" content="https://etrnalb.github.io/orilla-pages-demo/assets/img/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Orilla del Cielo Pasadena and Galena Park locations with addresses and hours" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Orilla Del Cielo | Cafe A Su Gusto" />
+  <meta name="twitter:description" content="Latino-owned coffee in Pasadena &amp; Galena Park, TX. Open 5 AM – 1 AM, drive-thru." />
+  <meta name="twitter:image" content="https://etrnalb.github.io/orilla-pages-demo/assets/img/og.jpg" />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Krona+One&family=Oswald:wght@500;600&family=Archivo:wght@400;500;600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=a0d1b88" />
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/",
+      "gsap": "https://cdn.jsdelivr.net/npm/gsap@3.12.5/index.js",
+      "gsap/": "https://cdn.jsdelivr.net/npm/gsap@3.12.5/"
+    }
+  }
+  </script>
+</head>
+<body data-theme="retro" data-page="story">
+  <div class="sky sky-night" aria-hidden="true"></div>
+  <div class="sky sky-dawn" aria-hidden="true"></div>
+  <canvas id="scene" aria-hidden="true"></canvas>
+
+  <header class="nav">
+    <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="sidebar"><span></span><span></span><span></span></button>
+    <a href="index.html" class="wordmark"><img src="assets/img/sun.png" alt="" width="34" height="34" />Orilla <span>del</span> Cielo</a>
+    <nav>
+      <a href="index.html">Home</a><a href="menu.html">Menu</a><a href="story.html" aria-current="page">Our Story</a><a href="visit.html">Visit &amp; Contact</a>
+      <a class="btn btn-sm" href="https://orilladelcielo.square.site" target="_blank" rel="noopener">Order</a>
+    </nav>
+  </header>
+
+  <!-- Sidebar menu: every page, one tap away -->
+  <div class="sidebar" id="sidebar" hidden>
+    <div class="sidebar-backdrop" data-close-sidebar></div>
+    <aside class="sidebar-panel" aria-label="Site menu">
+      <div class="sidebar-top">
+        <a href="index.html" class="wordmark"><img src="assets/img/sun.png" alt="" width="34" height="34" />Orilla <span>del</span> Cielo</a>
+        <button class="sidebar-close" type="button" aria-label="Close menu" data-close-sidebar>&times;</button>
+      </div>
+      <nav class="side-links"><a class="side-link" href="index.html"><span>Home</span><small>Inicio</small></a><a class="side-link" href="menu.html"><span>Menu</span><small>Favoritos, café, food</small></a><a class="side-link" href="story.html" aria-current="page"><span>Our Story</span><small>Meet Angel &amp; Janet</small></a><a class="side-link" href="visit.html"><span>Visit &amp; Contact</span><small>Hours, maps, socials</small></a></nav>
+      <div class="side-order">
+        <a class="btn" href="https://orilladelcielo.square.site" target="_blank" rel="noopener">Order · Pasadena</a>
+        <a class="btn btn-ghost" href="https://orilladelcielo.square.site/?location=LCRHGWQV8M2PG" target="_blank" rel="noopener">Order · Galena Park</a>
+      </div>
+      <div class="side-hours">
+        <p><strong>Pasadena</strong> <span class="status" data-loc="pasadena"></span></p>
+        <p><strong>Galena Park</strong> <span class="status" data-loc="galena"></span></p>
+      </div>
+      <div class="side-social">
+        <a href="https://www.instagram.com/orilladelcielo/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/></svg></a>
+        <a href="https://www.facebook.com/OrillaDelCielo/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.9v3h2.6V21h3z"/></svg></a>
+      </div>
+    </aside>
+  </div>
+
+  <main id="top">
+<!-- OUR STORY -->
+    <section id="story" class="panel story" data-scene="story">
+      <div class="wrap story-grid">
+        <figure class="owners">
+          <!-- Drop the owners' photo at assets/img/owners.jpg (portrait or square works best) -->
+          <img src="assets/img/owners.jpg" alt="Angel and Janet Sillas, owners of Orilla del Cielo" loading="lazy"
+               onerror="this.parentElement.classList.add('owners-missing'); this.remove();" />
+          <div class="owners-placeholder" aria-hidden="true">
+            <img src="assets/img/sun.png" alt="" />
+            <span>Owners' photo goes here</span>
+          </div>
+          <figcaption><span class="meet">Meet the owners</span><span class="meet-names">Angel &amp; Janet Sillas</span></figcaption>
+        </figure>
+        <div class="story-text">
+          <p class="eyebrow">Nuestra Historia</p>
+          <h1 class="page-title">It started with a coffee cart at church.</h1>
+          <p>Angel and Janet Sillas started with a little setup at Grace Church, pouring coffee for their church family. They had no idea where it would lead.</p>
+          <p>Since then, their family has grown from two to five. They opened the first shop in Galena Park, then a second on Spencer Highway in Pasadena. Same family, same faith, more cups.</p>
+        </div>
+      </div>
+      <div class="wrap">
+        <div class="timeline-wrap">
+          <div class="tl-line" aria-hidden="true"><div class="tl-fill"></div></div>
+          <ol class="timeline">
+          <li><span class="tl-dot"></span><span class="tl-year">2021</span><p>A coffee cart at Grace Church</p></li>
+          <li><span class="tl-dot"></span><span class="tl-year">Galena Park</span><p>Shop no. 1 on N Main St</p></li>
+          <li><span class="tl-dot"></span><span class="tl-year">Pasadena</span><p>Shop no. 2, now with a drive-thru</p></li>
+          <li><span class="tl-dot"></span><span class="tl-year">2026</span><p>A family of five, open till 1 AM</p></li>
+          </ol>
+        </div>
+      </div>
+      <div class="wrap community">
+        <article class="card community-card tilt">
+          <div class="cc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="4" r="2"/><path d="M6 21l3-6 3 2v4M9 15l1-5 4 2 3 1M10 10l-3 1-2 3M14 12l-1 4"/></svg></div>
+          <p class="eyebrow">Run Club</p>
+          <h3>0-100 Run Club</h3>
+          <p>Meet at the Pasadena shop to hang out, pray, run two miles, and finish with coffee. Night runs, pajama runs, all paces.</p>
+          <a class="social ig" href="https://www.instagram.com/0100runclub/" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/></svg></span><span><strong>Instagram</strong><small>@0100runclub</small></span></a>
+        </article>
+        <article class="card community-card tilt">
+          <div class="cc-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16V7h11v9M14 10h4l3 3v3h-2"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M9 17h6"/></svg></div>
+          <p class="eyebrow">Eventos</p>
+          <h3>Trocas y Café</h3>
+          <p>Car meets, pop-ups and holiday markets in the Spencer Hwy lot. Follow along for the next one.</p>
+          <a class="social ig" href="https://www.instagram.com/orilladelcielopasadena/" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/></svg></span><span><strong>Instagram</strong><small>@orilladelcielopasadena</small></span></a>
+        </article>
+      </div>
+    </section>
+
+    <!-- HECHO EN TEXAS -->
+    <section class="panel intro" data-scene="intro">
+      <div class="wrap right">
+        <p class="eyebrow">Hecho en Texas</p>
+        <h2>Open from <span class="hl">5 AM</span> to <span class="hl">1 AM</span>.<br />Early birds and night owls welcome.</h2>
+        <p>Café de olla, horchata, champurrado and a menu of house drinks you won't find anywhere else, made by a Latino-owned family of baristas on Spencer Highway.</p>
+        <figure class="photo">
+          <img src="assets/img/drinks.jpg" alt="A lineup of Orilla del Cielo drinks topped with cold foam, cinnamon, matcha and toasted marshmallow" width="600" height="400" loading="lazy" />
+        </figure>
+      </div>
+    </section>
+
+    <!-- SOCIAL PROOF: real numbers only. Reviews render from REVIEWS in js/main.js once the shop picks them. -->
+    <section id="community" class="panel proof" data-scene="proof">
+      <div class="wrap">
+        <p class="eyebrow">La Comunidad</p>
+        <h2>Pasadena and Galena Park show up for this coffee.</h2>
+        <div class="stats">
+          <div class="stat"><span class="stat-num" data-count="14.2" data-suffix="K" data-decimals="1">0</span><span class="stat-label">Instagram followers <em class="verified" title="Verified on Instagram">✓</em></span></div>
+          <div class="stat"><span class="stat-num" data-count="2">0</span><span class="stat-label">shops, one family</span></div>
+          <div class="stat"><span class="stat-num" data-count="20" data-suffix=" hrs">0</span><span class="stat-label">open a day in Pasadena</span></div>
+          <div class="stat"><span class="stat-num" data-count="2021" data-plain="1">0</span><span class="stat-label">serving since</span></div>
+        </div>
+        <div class="rating-badge" id="rating-badge" hidden></div>
+        <div class="reviews" id="reviews" hidden></div>
+      </div>
+    </section>
+
+      </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img class="footer-logo" src="assets/img/logo.png" alt="Orilla del Cielo" width="1400" height="1041" loading="lazy" />
+        <p>Texas-based, Latino-owned coffee shop. Est. 2021.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Síguenos</h4>
+        <div class="socials">
+          <a class="social ig" href="https://www.instagram.com/orilladelcielo/" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/></svg></span><span><strong>Instagram</strong><small>@orilladelcielo</small></span></a>
+          <a class="social ig" href="https://www.instagram.com/orilladelcielopasadena/" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/></svg></span><span><strong>Pasadena</strong><small>@orilladelcielopasadena</small></span></a>
+          <a class="social fb" href="https://www.facebook.com/OrillaDelCielo/" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.9v3h2.6V21h3z"/></svg></span><span><strong>Facebook</strong><small>Orilla Del Cielo</small></span></a>
+          <a class="social th" href="https://www.threads.com/@orilladelcielo" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M16.5 11.2c-.4-2.6-2.1-3.9-4.4-3.9-2.6 0-4.4 2-4.4 4.8 0 3 1.8 5 4.6 5 2.3 0 4-1.4 4-3.3 0-1.7-1.3-2.7-3.3-2.7-1.6 0-2.7.8-2.7 2 0 1 .8 1.7 2 1.7 2.5 0 3.4-2.6 3.4-5.3M19.5 12c0 5-3 8.3-7.5 8.3S4.5 17 4.5 12 7.5 3.7 12 3.7c3.6 0 6 1.9 7 5"/></svg></span><span><strong>Threads</strong><small>@orilladelcielo</small></span></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Pasadena</h4>
+        <p>6340 Spencer Hwy, Ste 140<br />5 AM – 1 AM · Closed Wed</p>
+        <h4>Galena Park</h4>
+        <p>105 N Main St<br />Mon – Fri 6 – 6 · Sat – Sun 6 – 5</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Orilla del Cielo</span>
+      <a class="btn btn-sm" href="https://orilladelcielo.square.site" target="_blank" rel="noopener">Order ahead</a>
+    </div>
+  </footer>
+
+  <!-- Mobile quick actions: sticky bar + bottom sheet to pick a location -->
+  <nav class="mobile-bar" aria-label="Quick actions">
+    <button class="mb-btn primary" type="button" data-sheet="order">Order ahead</button>
+    <button class="mb-btn" type="button" data-sheet="directions">Directions</button>
+  </nav>
+  <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title" hidden>
+    <div class="sheet-backdrop" data-close></div>
+    <div class="sheet-panel">
+      <div class="sheet-handle" aria-hidden="true"></div>
+      <h3 id="sheet-title">Order from</h3>
+      <a class="sheet-opt" target="_blank" rel="noopener"
+         data-order="https://orilladelcielo.square.site"
+         data-directions="https://www.google.com/maps/search/?api=1&amp;query=6340+Spencer+Hwy+Suite+140+Pasadena+TX+77505">
+        <span><strong>Pasadena</strong><small>6340 Spencer Hwy · Drive-thru</small></span>
+        <span class="status" data-loc="pasadena"></span>
+      </a>
+      <a class="sheet-opt" target="_blank" rel="noopener"
+         data-order="https://orilladelcielo.square.site/?location=LCRHGWQV8M2PG"
+         data-directions="https://www.google.com/maps/search/?api=1&amp;query=105+N+Main+St+Galena+Park+TX+77547">
+        <span><strong>Galena Park</strong><small>105 N Main St</small></span>
+        <span class="status" data-loc="galena"></span>
+      </a>
+      <button class="sheet-cancel" type="button" data-close>Cancel</button>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js?v=a0d1b88"></script>
+</body>
+</html>
